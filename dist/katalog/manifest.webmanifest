@@ -1,0 +1,17 @@
+{
+  "name": "Erçelebiler — İç Kapılar",
+  "short_name": "Erçelebiler",
+  "description": "Panel, PVC, melamin, lake ve laminat iç kapılar. Kapınızı 3D olarak görün.",
+  "lang": "tr",
+  "start_url": "/katalog/tr/",
+  "scope": "/katalog/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/katalog/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/katalog/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/katalog/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/katalog/brand/logo-icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

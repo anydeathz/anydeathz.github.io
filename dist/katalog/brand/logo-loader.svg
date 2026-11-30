@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 1080 1025" role="img" aria-label="Yükleniyor / Loading">
+  <title>Erçelebiler</title>
+  <style>
+    .arc { fill-opacity: .14; stroke: url(#erc-arc); stroke-width: 7; stroke-dasharray: 1; stroke-dashoffset: 1;
+           animation: draw 1.1s cubic-bezier(.65,0,.35,1) forwards, fill .55s ease-out forwards; }
+    .arc-1 { animation-delay: 0s, .75s; }
+    .arc-2 { animation-delay: .18s, .9s; }
+    .e { opacity: .16; transform-box: fill-box; transform-origin: left center;
+         animation: slide .6s cubic-bezier(.2,.9,.25,1.25) forwards; }
+    .e-top  { animation-delay: 1.0s; }
+    .e-body { animation-delay: 1.15s; }
+    .e-fold { animation-delay: 1.3s; }
+    .sheen { animation: sheen 2.2s ease-in-out 1.9s infinite; transform: translateX(-1400px); }
+    .breathe { transform-origin: 500px 470px; animation: breathe 2.2s ease-in-out 1.9s infinite; }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes fill  { to { fill-opacity: 1; stroke-width: 0; } }
+    @keyframes slide { from { opacity: .16; transform: translateX(-90px) skewX(-8deg); } to { opacity: 1; transform: none; } }
+    @keyframes sheen { 0% { transform: translateX(-1400px); } 60%, 100% { transform: translateX(1400px); } }
+    @keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.025); } }
+    @media (prefers-reduced-motion: reduce) {
+      .arc, .e { animation: none; opacity: 1; fill-opacity: 1; stroke-width: 0; }
+      .sheen, .breathe { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="erc-arc" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9E2F3A"/><stop offset=".55" stop-color="#C42B52"/><stop offset="1" stop-color="#E8245F"/>
+    </linearGradient>
+    <linearGradient id="erc-e" x1="230" y1="0" x2="775" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#067F9C"/><stop offset=".5" stop-color="#5E9FA8"/><stop offset="1" stop-color="#ABD1B3"/>
+    </linearGradient>
+    <linearGradient id="erc-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="erc-shapes">
+      <path d="M290 922C150 820 0 660 0 470C0 200 230 0 488 0C750 0 976 210 976 470C976 650 850 820 685 922C790 840 850 770 878 690C930 560 925 420 860 320C780 190 640 123 488 123C330 123 180 200 100 330C40 440 40 600 97 697C150 790 220 870 290 922Z"/>
+      <path d="M228 868C140 790 75 680 75 560C75 320 270 147 488 147C710 147 915 320 915 540C915 700 840 820 748 868C805 800 848 700 848 594C848 400 690 272 488 272C290 272 130 405 130 600C130 720 172 810 228 868Z"/>
+      <path d="M248 342C420 330 600 326 768 330L752 428C580 422 400 426 232 440Z"/>
+      <path d="M262 480L410 480L385 572C480 568 590 568 680 572L657 668C560 664 450 664 365 668C352 700 343 760 345 795C345 815 360 828 400 832C500 838 600 825 685 808L662 908C560 935 400 940 300 885C220 830 200 720 205 640C210 560 240 510 262 480Z"/>
+    </g>
+    <clipPath id="erc-clip"><use href="#erc-shapes"/></clipPath>
+  </defs>
+  <g class="breathe">
+    <path class="arc arc-1" pathLength="1" fill="url(#erc-arc)" d="M290 922C150 820 0 660 0 470C0 200 230 0 488 0C750 0 976 210 976 470C976 650 850 820 685 922C790 840 850 770 878 690C930 560 925 420 860 320C780 190 640 123 488 123C330 123 180 200 100 330C40 440 40 600 97 697C150 790 220 870 290 922Z"/>
+    <path class="arc arc-2" pathLength="1" fill="url(#erc-arc)" d="M228 868C140 790 75 680 75 560C75 320 270 147 488 147C710 147 915 320 915 540C915 700 840 820 748 868C805 800 848 700 848 594C848 400 690 272 488 272C290 272 130 405 130 600C130 720 172 810 228 868Z"/>
+    <path class="e e-top" fill="url(#erc-e)" stroke="#fff" stroke-width="12" paint-order="stroke" stroke-linejoin="round" d="M248 342C420 330 600 326 768 330L752 428C580 422 400 426 232 440Z"/>
+    <path class="e e-body" fill="url(#erc-e)" d="M262 480L410 480L385 572C480 568 590 568 680 572L657 668C560 664 450 664 365 668C352 700 343 760 345 795C345 815 360 828 400 832C500 838 600 825 685 808L662 908C560 935 400 940 300 885C220 830 200 720 205 640C210 560 240 510 262 480Z"/>
+    <path class="e e-fold" fill="#fff" fill-opacity=".22" d="M262 480C240 520 205 600 205 680C205 800 260 880 400 920C480 935 560 930 662 908C560 915 420 910 340 870C260 810 245 700 255 590C258 540 262 500 262 480Z"/>
+    <g clip-path="url(#erc-clip)"><g transform="skewX(-18)"><rect class="sheen" x="0" y="-40" width="360" height="1025" fill="url(#erc-sheen)"/></g></g>
+  </g>
+</svg>

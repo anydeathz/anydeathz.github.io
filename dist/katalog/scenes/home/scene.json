@@ -1,0 +1,50 @@
+{
+  "id": "home",
+  "name": {
+    "tr": "Ev",
+    "en": "Home"
+  },
+  "background": {
+    "type": "color",
+    "color": "#E4ECF4",
+    "note": "sky seen through the window"
+  },
+  "room": "/scenes/home/room.glb",
+  "roomMaterial": "unlit (baked, display-referred: MeshBasicMaterial, toneMapped=false)",
+  "environment": "/scenes/home/env.hdr",
+  "environmentIntensity": 1,
+  "toneMapping": "AgX",
+  "exposure": 0.342,
+  "door": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "openAngleDeg": 70,
+    "openDirection": "away"
+  },
+  "camera": {
+    "position": [
+      2.3,
+      1.5,
+      4.1
+    ],
+    "target": [
+      -0.45,
+      1,
+      0.35
+    ],
+    "fovDeg": 78.6
+  },
+  "controls": {
+    "minDistance": 1.6,
+    "maxDistance": 4.2,
+    "minPolarDeg": 55,
+    "maxPolarDeg": 95,
+    "minAzimuthDeg": -55,
+    "maxAzimuthDeg": 55,
+    "enablePan": false
+  },
+  "note": "three.js is Y-up: Blender (x, y, z) -> three (x, z, -y). Room is pre-lit: draw with MeshBasicMaterial(map=room-light)."
+}

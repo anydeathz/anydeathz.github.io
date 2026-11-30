@@ -1,0 +1,50 @@
+{
+  "id": "office",
+  "name": {
+    "tr": "Ofis",
+    "en": "Office"
+  },
+  "background": {
+    "type": "color",
+    "color": "#E4ECF4",
+    "note": "sky seen through the glazing (not part of the baked room)"
+  },
+  "room": "/scenes/office/room.glb",
+  "roomMaterial": "unlit (baked, display-referred: MeshBasicMaterial, toneMapped=false)",
+  "environment": "/scenes/office/env.hdr",
+  "environmentIntensity": 1,
+  "toneMapping": "AgX",
+  "exposure": 0.189,
+  "door": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "openAngleDeg": 70,
+    "openDirection": "away"
+  },
+  "camera": {
+    "position": [
+      2.5,
+      1.5,
+      4.7
+    ],
+    "target": [
+      -0.4,
+      1.05,
+      0.2
+    ],
+    "fovDeg": 78.6
+  },
+  "controls": {
+    "minDistance": 1.6,
+    "maxDistance": 5,
+    "minPolarDeg": 55,
+    "maxPolarDeg": 95,
+    "minAzimuthDeg": -60,
+    "maxAzimuthDeg": 60,
+    "enablePan": false
+  },
+  "note": "three.js is Y-up: Blender (x, y, z) -> three (x, z, -y). Room is pre-lit: draw with MeshBasicMaterial."
+}
