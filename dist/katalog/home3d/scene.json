@@ -1,0 +1,333 @@
+{
+  "_doc": "Homepage walk-through. Coordinates are three.js (Y up). Baked GLBs: draw with MeshBasicMaterial(map), toneMapped=false; kind 'metal' as reflective metal, kind 'floor' gets live reflections. 'mobile' = half-resolution twin.",
+  "parts": {
+    "hall": [
+      {
+        "url": "/home3d/hall-floor.glb",
+        "mobile": "/home3d/hall-floor-m.glb",
+        "kind": "floor"
+      },
+      {
+        "url": "/home3d/hall-walls0.glb",
+        "mobile": "/home3d/hall-walls0-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/hall-walls1.glb",
+        "mobile": "/home3d/hall-walls1-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/hall-walls2.glb",
+        "mobile": "/home3d/hall-walls2-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/hall-slats.glb",
+        "mobile": "/home3d/hall-slats-m.glb",
+        "kind": "slats"
+      },
+      {
+        "url": "/home3d/hall-props0.glb",
+        "mobile": "/home3d/hall-props0-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-props1.glb",
+        "mobile": "/home3d/hall-props1-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-props2.glb",
+        "mobile": "/home3d/hall-props2-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-props3.glb",
+        "mobile": "/home3d/hall-props3-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-props4.glb",
+        "mobile": "/home3d/hall-props4-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-props5.glb",
+        "mobile": "/home3d/hall-props5-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/hall-metal.glb",
+        "mobile": "/home3d/hall-metal-m.glb",
+        "kind": "metal"
+      },
+      {
+        "url": "/home3d/hall-signs.glb",
+        "mobile": "/home3d/hall-signs-m.glb",
+        "kind": "signs"
+      }
+    ],
+    "showroom": [
+      {
+        "url": "/home3d/showroom-floor.glb",
+        "mobile": "/home3d/showroom-floor-m.glb",
+        "kind": "floor"
+      },
+      {
+        "url": "/home3d/showroom-walls0.glb",
+        "mobile": "/home3d/showroom-walls0-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/showroom-walls1.glb",
+        "mobile": "/home3d/showroom-walls1-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/showroom-slats.glb",
+        "mobile": "/home3d/showroom-slats-m.glb",
+        "kind": "slats"
+      },
+      {
+        "url": "/home3d/showroom-props.glb",
+        "mobile": "/home3d/showroom-props-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/showroom-metal.glb",
+        "mobile": "/home3d/showroom-metal-m.glb",
+        "kind": "metal"
+      },
+      {
+        "url": "/home3d/showroom-signs.glb",
+        "mobile": "/home3d/showroom-signs-m.glb",
+        "kind": "signs"
+      }
+    ],
+    "reception": [
+      {
+        "url": "/home3d/reception-floor.glb",
+        "mobile": "/home3d/reception-floor-m.glb",
+        "kind": "floor"
+      },
+      {
+        "url": "/home3d/reception-walls.glb",
+        "mobile": "/home3d/reception-walls-m.glb",
+        "kind": "walls"
+      },
+      {
+        "url": "/home3d/reception-props0.glb",
+        "mobile": "/home3d/reception-props0-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/reception-props1.glb",
+        "mobile": "/home3d/reception-props1-m.glb",
+        "kind": "props"
+      },
+      {
+        "url": "/home3d/reception-metal.glb",
+        "mobile": "/home3d/reception-metal-m.glb",
+        "kind": "metal"
+      },
+      {
+        "url": "/home3d/reception-signs.glb",
+        "mobile": "/home3d/reception-signs-m.glb",
+        "kind": "signs"
+      }
+    ]
+  },
+  "toneMapping": "AgX",
+  "exposure": 1.275,
+  "camera": [
+    {
+      "id": "01-tv",
+      "progress": 0.0,
+      "position": [
+        0.0,
+        2.05,
+        -1.85
+      ],
+      "target": [
+        0.0,
+        2.07,
+        -6.0
+      ],
+      "hfovDeg": 61.93
+    },
+    {
+      "id": "02-pullback",
+      "progress": 0.18,
+      "position": [
+        3.6,
+        1.75,
+        3.4
+      ],
+      "target": [
+        -0.8,
+        1.3,
+        -4.2
+      ],
+      "hfovDeg": 83.97
+    },
+    {
+      "id": "02b-logowall",
+      "progress": 0.26,
+      "position": [
+        1.6,
+        1.6,
+        -0.2
+      ],
+      "target": [
+        -7.0,
+        2.1,
+        -2.1
+      ],
+      "hfovDeg": 78.58
+    },
+    {
+      "id": "03-gallery",
+      "progress": 0.35,
+      "position": [
+        0.0,
+        1.6,
+        -1.6
+      ],
+      "target": [
+        0.0,
+        1.3,
+        6.0
+      ],
+      "hfovDeg": 78.58
+    },
+    {
+      "id": "04-showroom",
+      "progress": 0.62,
+      "position": [
+        -8.2,
+        1.65,
+        3.2
+      ],
+      "target": [
+        -13.0,
+        1.25,
+        4.0
+      ],
+      "hfovDeg": 83.97
+    },
+    {
+      "id": "04b-showsign",
+      "progress": 0.7,
+      "position": [
+        -10.6,
+        1.5,
+        7.4
+      ],
+      "target": [
+        -12.0,
+        2.1,
+        -0.9
+      ],
+      "hfovDeg": 78.58
+    },
+    {
+      "id": "05-reception",
+      "progress": 0.88,
+      "position": [
+        -9.2,
+        1.65,
+        9.6
+      ],
+      "target": [
+        -13.4,
+        1.6,
+        16.6
+      ],
+      "hfovDeg": 83.97
+    }
+  ],
+  "tv": {
+    "center": [
+      0.0,
+      2.1594,
+      -5.84
+    ],
+    "width": 4.3,
+    "height": 2.419,
+    "facing": "+z",
+    "video": "/media/hero-720.mp4",
+    "videoMobile": "/media/hero-480.mp4",
+    "poster": "/media/hero-poster.webp"
+  },
+  "doors": [
+    {
+      "id": "lake",
+      "position": [
+        0.0,
+        0.12,
+        5.55
+      ],
+      "rotationYDeg": 180.0
+    },
+    {
+      "id": "laminat",
+      "position": [
+        2.4,
+        0.12,
+        5.55
+      ],
+      "rotationYDeg": 180.0
+    },
+    {
+      "id": "melamin",
+      "position": [
+        -2.4,
+        0.12,
+        5.55
+      ],
+      "rotationYDeg": 180.0
+    },
+    {
+      "id": "panel",
+      "position": [
+        4.8,
+        0.12,
+        5.55
+      ],
+      "rotationYDeg": 180.0
+    },
+    {
+      "id": "pvc",
+      "position": [
+        -4.8,
+        0.12,
+        5.55
+      ],
+      "rotationYDeg": 180.0
+    },
+    {
+      "id": "Stage",
+      "position": [
+        -12.0,
+        0.14,
+        3.8
+      ],
+      "rotationYDeg": 62.0
+    }
+  ],
+  "series": [
+    "pvc",
+    "melamin",
+    "lake",
+    "laminat",
+    "panel"
+  ],
+  "env": {
+    "gallery": "/home3d/env-gallery.hdr",
+    "stage": "/home3d/env-stage.hdr"
+  },
+  "stage": {
+    "spinSeconds": 20
+  }
+}
