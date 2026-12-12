@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Finances">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Finances</title>
+  <script type="module" crossorigin src="/finance/assets/index-kyzTjGp4.js"></script>
+  <link rel="stylesheet" crossorigin href="/finance/assets/index-ahyRhCbG.css">
+</head>
+<body>
+  <div class="lock" id="lock" hidden>
+    <form id="unlock" method="post" action="" autocomplete="on">
+      <h1>Finances</h1>
+      <!-- account name for the password manager; the password is what unlocks the data -->
+      <input class="sr" type="text" id="username" name="username" autocomplete="username" value="finance" tabindex="-1" aria-hidden="true">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" required spellcheck="false" autocapitalize="off">
+      <label class="remember"><input type="checkbox" id="remember"> Stay unlocked on this device</label>
+      <button type="submit" id="go">Unlock</button>
+      <p id="err" role="alert"></p>
+    </form>
+  </div>
+  <div id="app" hidden>
+    <header class="bar"><span class="brand">Finances</span><nav class="nav" id="nav"></nav>
+      <span class="right s muted"><span id="asof"></span><button class="lockbtn" id="lockbtn" type="button">Lock</button></span></header>
+    <main class="page" id="page"></main>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+</body>
+</html>
