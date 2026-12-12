@@ -12,11 +12,10 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#121417">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <title>Finances</title>
-  <script type="module" crossorigin src="/finance/assets/index-DsnYksZ5.js"></script>
-  <link rel="stylesheet" crossorigin href="/finance/assets/index-BaZlo3AB.css">
+  <script type="module" crossorigin src="/finance/assets/index-CaimK76F.js"></script>
+  <link rel="stylesheet" crossorigin href="/finance/assets/index-BRPFtfd-.css">
 </head>
 <body>
   <div class="lock" id="lock" hidden>
@@ -39,7 +38,9 @@
   </div>
   <div id="app" hidden>
     <header class="bar"><span class="brand">Finances</span><nav class="nav" id="nav"></nav>
-      <span class="right s muted"><span id="asof"></span><button class="lockbtn" id="lockbtn" type="button">Lock</button></span></header>
+      <span class="right s muted"><span id="asof"></span>
+      <button class="barbtn" id="maskbtn" type="button" aria-pressed="false" aria-label="Hide amounts" title="Hide amounts"></button>
+      <button class="barbtn logout" id="lockbtn" type="button" aria-label="Log out" title="Log out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></span></header>
     <main class="page" id="page"></main>
     <nav class="tabs" id="tabs"></nav>
   </div>
